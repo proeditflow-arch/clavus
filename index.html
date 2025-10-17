@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get More Clients Without Burning Out</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        
+        .hero p {
+            font-size: 1.5rem;
+            margin-bottom: 40px;
+            opacity: 0.95;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .why {
+            padding: 80px 20px;
+            background: white;
+        }
+        
+        .why h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: #2d3748;
+        }
+        
+        .why-intro {
+            text-align: center;
+            font-size: 1.3rem;
+            color: #4a5568;
+            margin-bottom: 40px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .why-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .why-content p {
+            font-size: 1.15rem;
+            color: #4a5568;
+            margin-bottom: 25px;
+            line-height: 1.8;
+        }
+        
+        .how {
+            padding: 80px 20px;
+            background: #f8f9fa;
+        }
+        
+        .how h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: #2d3748;
+        }
+        
+        .how-intro {
+            text-align: center;
+            font-size: 1.2rem;
+            color: #4a5568;
+            margin-bottom: 60px;
+        }
+        
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .step-simple {
+            background: white;
+            padding: 35px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.07);
+        }
+        
+        .step-num {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            line-height: 50px;
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        
+        .step-simple h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #2d3748;
+        }
+        
+        .step-simple p {
+            color: #4a5568;
+            font-size: 1.05rem;
+        }
+        
+        .results {
+            padding: 80px 20px;
+            background: white;
+        }
+        
+        .results h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: #2d3748;
+        }
+        
+        .results-intro {
+            text-align: center;
+            font-size: 1.2rem;
+            color: #4a5568;
+            margin-bottom: 60px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .outcomes {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 40px;
+        }
+        
+        .outcome {
+            background: #f8f9fa;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.07);
+            transition: transform 0.3s ease;
+        }
+        
+        .outcome:hover {
+            transform: translateY(-5px);
+        }
+        
+        .outcome-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+        
+        .outcome h3 {
+            font-size: 1.6rem;
+            margin-bottom: 15px;
+            color: #2d3748;
+        }
+        
+        .outcome p {
+            color: #4a5568;
+            font-size: 1.1rem;
+        }
+        
+        .cta {
+            padding: 80px 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-align: center;
+        }
+        
+        .faq {
+            padding: 80px 20px;
+            background: #f8f9fa;
+        }
+        
+        .faq h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: #2d3748;
+        }
+        
+        .faq-intro {
+            text-align: center;
+            font-size: 1.2rem;
+            color: #4a5568;
+            margin-bottom: 60px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .faq-list {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .faq-item {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.07);
+        }
+        
+        .faq-item h3 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            color: #667eea;
+        }
+        
+        .faq-item p {
+            font-size: 1.1rem;
+            color: #4a5568;
+            line-height: 1.7;
+        }
+        
+        .cta h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        
+        .cta p {
+            font-size: 1.3rem;
+            margin-bottom: 40px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .contact-form {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+        }
+        
+        .form-group {
+            margin-bottom: 25px;
+            text-align: left;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: #2d3748;
+            font-weight: 600;
+        }
+        
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #e2e8f0;
+            border-radius: 6px;
+            font-size: 1rem;
+            font-family: inherit;
+        }
+        
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+        
+        .submit-btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 6px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s ease;
+        }
+        
+        .submit-btn:hover {
+            transform: scale(1.05);
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 6px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            transition: transform 0.3s ease;
+            animation: rotate 3s ease-in-out infinite;
+        }
+        
+        .hero .cta-button,
+        .cta .cta-button {
+            background: white;
+            color: #667eea;
+        }
+        
+        .hero .cta-button:hover,
+        .cta .cta-button:hover {
+            background: #f8f9fa;
+        }
+        
+        .cta-button:hover {
+            transform: scale(1.05);
+            animation: none;
+        }
+        
+        @keyframes rotate {
+            0%, 100% {
+                transform: rotate(0deg);
+            }
+            25% {
+                transform: rotate(-3deg);
+            }
+            75% {
+                transform: rotate(3deg);
+            }
+        }
+        
+        .section-cta {
+            margin-top: 40px;
+            text-align: center;
+        }
+        
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .hero p {
+                font-size: 1.2rem;
+            }
+            
+            .results h2,
+            .how h2,
+            .why h2,
+            .faq h2,
+            .cta h2 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <section class="hero">
+        <div class="container">
+            <h1>Get More Clients. Save Your Time. Grow Predictably.</h1>
+            <p>We handle your marketing so you can focus on your business. More clients reach out. Less time wasted. Real growth every month.</p>
+            <div class="section-cta">
+                <a href="https://form.typeform.com/to/j0NpwJXx" target="_blank" class="cta-button">Let's Talk About Your Brand</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="why">
+        <div class="container">
+            <h2>Why This Matters</h2>
+            <p class="why-intro">You're already making good money. But you know you could be doing more — if only the right people knew about you.</p>
+            
+            <div class="why-content">
+                <p>Right now, you're probably spending too much time on things that don't grow your business. You post when you remember. You hope someone sees it. You wait for referrals.</p>
+                
+                <p>Meanwhile, your competitors are showing up everywhere. They're getting the clients you should be getting.</p>
+                
+                <p>The truth is: <strong>being good at what you do isn't enough anymore.</strong> If people don't see you, they can't hire you.</p>
+                
+                <p>That's where we come in. We make sure the right people see you, trust you, and reach out to work with you — so you can focus on what you actually love doing.</p>
+            </div>
+            <div class="section-cta">
+                <a href="https://form.typeform.com/to/j0NpwJXx" target="_blank" class="cta-button">Let's Talk About Your Brand</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="how">
+        <div class="container">
+            <h2>How It Works</h2>
+            <p class="how-intro">Simple. No confusion. Here's exactly what happens:</p>
+            
+            <div class="steps">
+                <div class="step-simple">
+                    <div class="step-num">1</div>
+                    <h3>We Talk</h3>
+                    <p>Tell us about your business, your goals, and who you want to reach. This takes about 30 minutes.</p>
+                </div>
+                
+                <div class="step-simple">
+                    <div class="step-num">2</div>
+                    <h3>We Plan</h3>
+                    <p>We figure out what to say and where to show up so the right people notice you.</p>
+                </div>
+                
+                <div class="step-simple">
+                    <div class="step-num">3</div>
+                    <h3>We Do Everything</h3>
+                    <p>We handle your posts, your content, your ads — everything. You just approve and watch it work.</p>
+                </div>
+                
+                <div class="step-simple">
+                    <div class="step-num">4</div>
+                    <h3>You Grow</h3>
+                    <p>More people see you. More clients reach out. Your business grows while you stay focused on what you do best.</p>
+                </div>
+            </div>
+            <div class="section-cta">
+                <a href="https://form.typeform.com/to/j0NpwJXx" target="_blank" class="cta-button">Let's Talk About Your Brand</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="results">
+        <div class="container">
+            <h2>Here's What You'll Actually Get</h2>
+            <p class="results-intro">No fluff. No jargon. Just real results that help you grow your business and free up your time.</p>
+            
+            <div class="outcomes">
+                <div class="outcome">
+                    <div class="outcome-icon">💰</div>
+                    <h3>More Money Coming In</h3>
+                    <p>Stop waiting for referrals. Start getting new clients reaching out to you every week because they've seen your work and trust you already.</p>
+                </div>
+                
+                <div class="outcome">
+                    <div class="outcome-icon">⏰</div>
+                    <h3>Your Time Back</h3>
+                    <p>No more stressing about what to post or when to post it. We handle everything so you can focus on actually running your business.</p>
+                </div>
+                
+                <div class="outcome">
+                    <div class="outcome-icon">🎯</div>
+                    <h3>The Right People Find You</h3>
+                    <p>Attract clients who are actually excited to work with you, understand your value, and don't haggle over price.</p>
+                </div>
+                
+                <div class="outcome">
+                    <div class="outcome-icon">📈</div>
+                    <h3>Steady Growth You Can Count On</h3>
+                    <p>No more rollercoaster months. Build a business where you know clients are coming, revenue is growing, and you're finally in control.</p>
+                </div>
+                
+                <div class="outcome">
+                    <div class="outcome-icon">✨</div>
+                    <h3>A Brand People Remember</h3>
+                    <p>Be the first person your audience thinks of when they need what you offer. Build a reputation that speaks for itself.</p>
+                </div>
+                
+                <div class="outcome">
+                    <div class="outcome-icon">😌</div>
+                    <h3>Peace of Mind</h3>
+                    <p>Sleep better knowing your business isn't just surviving — it's thriving. And you're not doing it alone anymore.</p>
+                </div>
+            </div>
+            <div class="section-cta">
+                <a href="https://form.typeform.com/to/j0NpwJXx" target="_blank" class="cta-button">Let's Talk About Your Brand</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq">
+        <div class="container">
+            <h2>Questions You Might Be Asking</h2>
+            <p class="faq-intro">We get it. You want to make sure this is the right move. Here's what most business owners ask us:</p>
+            
+            <div class="faq-list">
+                <div class="faq-item">
+                    <h3>How long until I see results?</h3>
+                    <p>Most clients start seeing more engagement and inquiries within the first 30 days. Real, consistent growth builds over 3-6 months as your brand becomes recognizable and trusted in your space.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Do I need to be posting every day myself?</h3>
+                    <p>Nope. That's exactly why we're here. We handle the posting, content creation, and strategy. You just focus on running your business and serving your clients.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>What if I don't know what my "brand message" is?</h3>
+                    <p>That's totally normal — and that's what we help you figure out. We'll dig into what makes you different, what your audience needs to hear, and how to say it in a way that actually connects.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>Is this just another marketing agency?</h3>
+                    <p>We're not here to post random content and disappear. We're here to build your brand into something people remember and trust. We work with you, not just for you.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>What if I've tried marketing before and it didn't work?</h3>
+                    <p>You're not alone. Most people try things randomly without a clear strategy. We don't guess — we create a system tailored to your business, your audience, and your goals. That's the difference.</p>
+                </div>
+                
+                <div class="faq-item">
+                    <h3>How involved do I need to be?</h3>
+                    <p>As much or as little as you want. We need about 30 minutes a week for check-ins and approvals. Beyond that, we handle everything while keeping you in the loop.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <div class="container">
+            <h2>Book Your 15-Min Discovery Call</h2>
+            <p>A short, focused chat to understand your goals and see how we can help your brand grow.</p>
+            <p style="font-size: 1.1rem; margin-top: 15px; opacity: 0.95;">No pressure — just clarity.</p>
+            
+            <div style="margin-top: 40px;">
+                <a href="https://form.typeform.com/to/j0NpwJXx" target="_blank" class="cta-button">Let's Talk About Your Brand</a>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
